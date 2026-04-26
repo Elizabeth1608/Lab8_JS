@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кто ты сегодня?</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="dialog-box">
+            <div class="avatar">
+                <i class="fas fa-paw"></i>
+            </div>
+            <div class="message" id="message">
+                Добро пожаловать, странник!
+            </div>
+        </div>
+
+        <div class="options" id="options">
+            <button class="option-btn" data-action="name">
+                <i class="fas fa-user"></i> Я скажу своё имя
+            </button>
+            <button class="option-btn" data-action="random">
+                <i class="fas fa-dice"></i> Придумай имя сам
+            </button>
+        </div>
+
+        <div id="animalChoice" style="display: none;">
+            <div class="dialog-box">
+                <div class="avatar">
+                    <i class="fas fa-paw"></i>
+                </div>
+                <div class="message">
+                    На чьей ты стороне?
+                </div>
+            </div>
+            <div class="options">
+                <button class="animal-option" data-animal="cat">
+                    <i class="fas fa-cat"></i> Коты
+                </button>
+                <button class="animal-option" data-animal="dog">
+                    <i class="fas fa-dog"></i> Собаки
+                </button>
+                <button class="animal-option" data-animal="fox">
+                    <i class="fas fa-paw"></i> Лисы
+                </button>
+            </div>
+        </div>
+
+        <div id="animalInfo" style="display: none;">
+            <div class="dialog-box">
+                <div class="avatar" id="animalAvatar">
+                    <i class="fas fa-paw"></i>
+                </div>
+                <div class="message" id="factText">...</div>
+            </div>
+            <div class="image-container">
+                <img id="animalImg" alt="Животное" referrerpolicy="no-referrer">
+            </div>
+            <div class="options">
+                <button id="backBtn">
+                    <i class="fas fa-arrow-left"></i> К выбору
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

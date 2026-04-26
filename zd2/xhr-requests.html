@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XHR Console</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a0e12;
+            font-family: 'Courier New', 'Fira Code', monospace;
+            padding: 24px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .console {
+            max-width: 1000px;
+            width: 100%;
+            background: #0c0f15;
+            border-radius: 12px;
+            border: 1px solid #1e2a2e;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+            overflow: hidden;
+        }
+
+        .console-header {
+            background: #0a0e12;
+            padding: 12px 20px;
+            border-bottom: 1px solid #1a2a2e;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .console-header button {
+            background: #0c1a1c;
+            border: 1px solid #2e4a4e;
+            color: #4ade80;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 8px 18px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .console-header button:hover {
+            background: #1a3a3e;
+            border-color: #6ee7b0;
+            color: #a3f5c5;
+            box-shadow: 0 0 6px #4ade8033;
+        }
+
+        .console-output {
+            background: #0a0e12;
+            padding: 20px;
+            min-height: 500px;
+            max-height: 600px;
+            overflow-y: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .log-line {
+            padding: 6px 0;
+            border-bottom: 1px solid #162022;
+            white-space: pre-wrap;
+            word-break: break-word;
+        }
+
+        .log-info {
+            color: #4ade80;
+        }
+
+        .log-error {
+            color: #f87171;
+        }
+
+        .log-muted {
+            color: #6b8c8e;
+        }
+
+        .log-success {
+            color: #4ade80;
+            font-weight: normal;
+        }
+
+        .log-prefix {
+            color: #2e9a6e;
+            user-select: none;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0a0e12;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #1e3a3e;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #2e5a5e;
+        }
+    </style>
+</head>
+<body>
+<div class="console">
+    <div class="console-header">
+        <button id="callbackBtn">> CALLBACK_MODE</button>
+        <button id="promiseBtn">> PROMISE_THEN_MODE</button>
+        <button id="asyncBtn">> ASYNC_AWAIT_MODE</button>
+    </div>
+    <div id="consoleOutput" class="console-output">
+        <div class="log-line log-muted">> CONSOLE_READY</div>
+        <div class="log-line log-muted">> НАЖМИТЕ КНОПКУ ДЛЯ ЗАПУСКА ЗАПРОСОВ</div>
+    </div>
+</div>
+
+<script src="xhr-requests.js"></script>
+</body>
+</html>

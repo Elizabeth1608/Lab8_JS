@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+}
+
+.dialog-box {
+    background: #0f3460;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.dialog-box:first-child {
+    margin-top: 0;
+}
+
+.dialog-box:last-child {
+    margin-bottom: 20px;
+}
+
+.dialog-box + .options {
+    margin-top: 5px;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    background: #e94560;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 0 0 3px #ff6b6b;
+}
+
+.avatar i {
+    font-size: 28px;
+    color: white;
+}
+
+.message {
+    flex: 1;
+    background: #1a1a2e;
+    padding: 15px;
+    border-radius: 15px;
+    color: #eee;
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.options {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+#options {
+    gap: 30px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+#animalChoice {
+    margin-top: 20px;
+}
+
+.option-btn, .animal-option, #backBtn {
+    background: #e94560;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.option-btn:hover, .animal-option:hover, #backBtn:hover {
+    background: #ff6b6b;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(233,69,96,0.4);
+}
+
+.option-btn.disabled, .option-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+    pointer-events: none;
+}
+
+.animal-option {
+    background: #533483;
+}
+
+.animal-option:hover {
+    background: #7b4bcb;
+}
+
+#animalChoice .options {
+    gap: 25px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.image-container {
+    text-align: center;
+    margin: 20px 0;
+    background: #0f3460;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+#animalImg {
+    max-width: 100%;
+    max-height: 350px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    transition: opacity 0.3s ease;
+    object-fit: cover;
+}
+
+#backBtn {
+    background: #0f3460;
+}
+
+#backBtn:hover {
+    background: #1a4a7a;
+}
+
+@media (max-width: 500px) {
+    .container {
+        max-width: 95%;
+    }
+    
+    .dialog-box {
+        padding: 15px;
+    }
+    
+    .avatar {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .avatar i {
+        font-size: 20px;
+    }
+    
+    .message {
+        font-size: 14px;
+    }
+    
+    .option-btn, .animal-option, #backBtn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    
+    #options {
+        gap: 15px;
+    }
+    
+    #animalChoice .options {
+        gap: 15px;
+    }
+}
